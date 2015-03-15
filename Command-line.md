@@ -1,5 +1,3 @@
-# Command line #
-
 Simply add the following parameter to your Java call:
 ```
   -javaagent:sizeofag.jar
