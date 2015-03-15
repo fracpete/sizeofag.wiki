@@ -1,5 +1,3 @@
-# Maven dependency #
-
 You can use the following dependency in your pom.xml:
 
 ```
