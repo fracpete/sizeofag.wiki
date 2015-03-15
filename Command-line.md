@@ -3,7 +3,7 @@ Simply add the following parameter to your Java call:
   -javaagent:sizeofag.jar
 ```
 
-# Source code #
+## Source code ##
 
 The following class outputs the size of an Integer object and of an instance of itself:
 
