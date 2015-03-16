@@ -1,6 +1,6 @@
 You can use the following dependency in your pom.xml:
 
-```
+```xml
 <dependency>
   <groupId>com.googlecode.sizeofag</groupId>
   <artifactId>sizeofag</artifactId>
